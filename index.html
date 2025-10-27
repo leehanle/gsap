@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"></script>
+    <style>
+      * {
+        margin: 0px;
+        padding: 0px;
+      }
+      section {
+        display: flex;
+        width: 100%;
+        /* margin: 0px auto; */
+        justify-content: center;
+        align-items: center;
+        gap: 50px;
+        padding: 50px;
+        height: 100vh;
+        border-radius: 50% 0px 0px 0px;
+        position: sticky;
+        top: 0;
+      }
+      .all1 {
+        background-color: #ccc;
+      }
+      .all2 {
+        background-image: linear-gradient(#ccc, #333);
+      }
+      .all3 {
+        background-color: #333;
+      }
+      .left {
+        width: 40%;
+        height: 500px;
+        opacity: 0;
+        margin-top: 200px;
+      }
+      .left img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+      .right {
+        width: 40%;
+        opacity: 0;
+        margin-top: 200px;
+      }
+      .right h2 {
+        font-size: 5vw;
+        margin-bottom: 20px;
+      }
+      .right p {
+        margin-bottom: 20px;
+      }
+      .right li {
+        margin: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <section class="all1">
+      <div class="left">
+        <img src="img/KakaoTalk_20251013_110313855.png" alt="" />
+      </div>
+      <div class="right">
+        <h2>Daebang<br />Undustry</h2>
+        <p>
+          Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quis atque
+          tempore obcaecati quam. Quibusdam doloremque exercitationem ipsum
+          deleniti voluptatem, quaerat ipsa laudantium vero, voluptas, tempora
+          et. Sint quasi voluptates ex!
+        </p>
+        <p>
+          Box구조와 전체적 레이아웃 제작에 대한 이해 및 실력향상을 위해 국내
+          기업사이트 중 트렌드에 맞고 인터렉션 구현이 화려하며 비쥬얼적으로
+          탁월한 웹사이트를 선정하여 Clone Coding 으로 퍼블리싱 실력을
+          키우기위해 노력하였습니다.
+        </p>
+        <ul>
+          <li>Html CSS MarkUp</li>
+          <li>JQuery javaScript</li>
+          <li>PC Web</li>
+        </ul>
+      </div>
+    </section>
+    <section class="all2">
+      <div class="left">
+        <img src="img/KakaoTalk_20251013_110329700.png" alt="" />
+      </div>
+      <div class="right">
+        <h2>Daebang<br />Undustry</h2>
+        <p>
+          Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quis atque
+          tempore obcaecati quam. Quibusdam doloremque exercitationem ipsum
+          deleniti voluptatem, quaerat ipsa laudantium vero, voluptas, tempora
+          et. Sint quasi voluptates ex!
+        </p>
+        <p>
+          Box구조와 전체적 레이아웃 제작에 대한 이해 및 실력향상을 위해 국내
+          기업사이트 중 트렌드에 맞고 인터렉션 구현이 화려하며 비쥬얼적으로
+          탁월한 웹사이트를 선정하여 Clone Coding 으로 퍼블리싱 실력을
+          키우기위해 노력하였습니다.
+        </p>
+        <ul>
+          <li>Html CSS MarkUp</li>
+          <li>JQuery javaScript</li>
+          <li>PC Web</li>
+        </ul>
+      </div>
+    </section>
+    <section class="all3">
+      <div class="left">
+        <img src="img/KakaoTalk_20251013_110348351.png" alt="" />
+      </div>
+      <div class="right">
+        <h2>Daebang<br />Undustry</h2>
+        <p>
+          Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quis atque
+          tempore obcaecati quam. Quibusdam doloremque exercitationem ipsum
+          deleniti voluptatem, quaerat ipsa laudantium vero, voluptas, tempora
+          et. Sint quasi voluptates ex!
+        </p>
+        <p>
+          Box구조와 전체적 레이아웃 제작에 대한 이해 및 실력향상을 위해 국내
+          기업사이트 중 트렌드에 맞고 인터렉션 구현이 화려하며 비쥬얼적으로
+          탁월한 웹사이트를 선정하여 Clone Coding 으로 퍼블리싱 실력을
+          키우기위해 노력하였습니다.
+        </p>
+        <ul>
+          <li>Html CSS MarkUp</li>
+          <li>JQuery javaScript</li>
+          <li>PC Web</li>
+        </ul>
+      </div>
+    </section>
+    <script>
+      gsap.registerPlugin(ScrollTrigger);
+      gsap
+        .timeline({
+          scrollTrigger: {
+            trigger: ".all1",
+            start: "top top ",
+            end: "bottom 50%",
+            scrub: 2,
+            markers: true,
+          },
+        })
+        .to(".all1 .left", { opacity: 1, marginTop: 0 }, 0)
+        .to(".all1 .right", { opacity: 1, marginTop: 0 }, 0);
+
+      gsap.registerPlugin(ScrollTrigger);
+      gsap
+        .timeline({
+          scrollTrigger: {
+            trigger: ".all2",
+            start: "top top",
+            end: "bottom 50%",
+            scrub: 2,
+            markers: true,
+          },
+        })
+        .to(".all2 .left", { opacity: 1, marginTop: 0 }, 0)
+        .to(".all2 .right", { opacity: 1, marginTop: 0 }, 0);
+
+      gsap.registerPlugin(ScrollTrigger);
+      gsap
+        .timeline({
+          scrollTrigger: {
+            trigger: ".all3",
+            start: "top top",
+            end: "bottom bottom",
+            scrub: 2,
+            markers: true,
+          },
+        })
+        .to(".all3 .left", { opacity: 1, marginTop: 0 }, 0)
+        .to(".all3 .right", { opacity: 1, marginTop: 0 }, 0);
+    </script>
+  </body>
+</html>
